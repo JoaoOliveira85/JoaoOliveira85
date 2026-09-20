@@ -5,7 +5,7 @@ Software engineer in Copenhagen, originally from Porto. Frontend first, with a w
 ## What I work on
 
 - Production web applications in React, Next.js and TypeScript, six-plus years of them.
-- Design systems and component libraries. At Flutter Entertainment I owned the shared library behind a microfrontend sportsbook and built the case for accessibility across its backoffice tooling.
+- Design systems and component libraries.
 - Backend, more recently: Java, Spring Boot and Kafka on a real-time risk pipeline.
 - Testing as a habit rather than a phase: Jest, React Testing Library, Cypress, Playwright, JUnit. I have guest-lectured on frontend testing.
 - AI in the workflow without lowering the bar. I led AI tooling adoption for my team. An agent can draft, but it is still my name on the pull request.
