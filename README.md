@@ -1,6 +1,6 @@
 # João Oliveira
 
-Software engineer in Copenhagen, originally from Porto. Frontend first, with a working backend range in Java and Spring.
+Software engineer in Vejle, Denmark, originally from Porto. Frontend first, with a working backend range in Java and Spring.
 
 ## What I work on
 
